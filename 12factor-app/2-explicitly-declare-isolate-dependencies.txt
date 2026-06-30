@@ -1,0 +1,6 @@
+#We need to seperate dependencies for every codebase
+we need to mention the dependencies in requirements.txt in root folder of codebase repository
+And if it involves system dependencies we can mention them in Dockerfile
+
+dependencies should be mentioned properly with versions
+as incase of python every code base runs in seperate virtual environment of python

@@ -1,0 +1,6 @@
+1. CodeBase:
+It is like if we have multiple microservices for example payments, cart, addresses
+then for each microservice we need to have different code base that is we should maintain
+them in a microservices way rather than in a monolithic way.
+
+However within each code base we need to have working staing and dev and prod areas as well.
