@@ -1,0 +1,7 @@
+in the example that is app.py we used the redis server for cache purpose or else if we use s3 buckets for storing images
+or else if we use smtp service for sending mails all these services are known as backing services that is these are attached services
+and our code base should not depend on these attached services that is if we initially have redis server in onpremise and we changed it to cloud 
+our code base should connect to cloud also easily with small config change not huge changes.
+
+
+the above is need to be true for all services

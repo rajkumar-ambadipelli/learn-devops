@@ -1,0 +1,12 @@
+The concurrency is the most important part while building a modern application.
+suppose while without huge traffic if our application is running on single server while when huge traffic comes it need to scale to another server
+that is horizontal scaling for this to happen our application needed to be a stateless application that is the browser should send each and every detail for each request no past memory 
+like that
+
+requests---> load balancer ---> network of servers
+
+STATELESS: Easy for scaling: Modern applications
+STATEFULL: Previous history: Scaling not possible
+
+
+https://www.redhat.com/en/topics/cloud-native-apps/stateful-vs-stateless

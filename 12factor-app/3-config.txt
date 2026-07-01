@@ -1,0 +1,8 @@
+The configurations like for connecting to redis server
+all those needs to be stored under seperate file that is .env instead of the directly mentioning in the codebase
+this helps in using the same codebase in all environments like development staging and production without changing codebase by only changing in .env which is outside of codebase
+this is storing the attached resources config in seperate file 
+
+all the environment variables should be stored in environment variables
+
+by this no codelevel changes and stops us from exposing sensitive information

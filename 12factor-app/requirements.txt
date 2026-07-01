@@ -1,4 +1,4 @@
 #This is example for keeping the code base Dependencies specifcally and clearly
 flask==2.0.0
 #Every codebase need to have seperate dependencies and thier respective versions
-and each and every codebase need to run in seperate virtual environment example in case of python
+#and each and every codebase need to run in seperate virtual environment example in case of python

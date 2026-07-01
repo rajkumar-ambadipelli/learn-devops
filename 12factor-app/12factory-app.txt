@@ -4,12 +4,12 @@
 4. Backing Services
 5. Build, release, run
 6. Processes
-7. Port Binding
+7. Port Binding: application need to run any port we want
 8. Concurrency
-9. Disposability
-10. Dev/Prod parity (keeping the diff minimal)
-11. Logs
-12. Admin Processes
+9. Disposability: appliction start time and stop time should be in moment notice and need to have graceful shutdown while stopping the server after the traffic got low without killing ongoing request
+10. Dev/Prod parity (keeping the diff minimal): the difference between the prod and dev envs should be minimal from minutes to hours using the ci/cd tools like the docker envs
+11. Logs: Logs should be always central logging system using elkstack fluentd and splunk solutions we can make a centralized logging system so that running multiple server all logs to single centralized logging system
+12. Admin Processes: the administrator tasks such as restarting the server or in the example the visitor count again to 1 should be handled seperately
 
 ------------------------------------------------
 ------------------------------------------------

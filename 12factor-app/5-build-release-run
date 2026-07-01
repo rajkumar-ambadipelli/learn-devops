@@ -1,0 +1,11 @@
+building and making new release and running them should be independent this makes easier for roll backing.
+
+example 
+
+dockerfile with codebase and config
+
+making image and building container making artifact
+
+and running it that is deploying it 
+
+if a issue comes roll back to previous artifact: image and build that container and deploy it until the issue is resolved.

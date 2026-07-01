@@ -1,0 +1,9 @@
+As mentioned in the concurrency.
+
+No application should be stateful as in this the request information is stored in the server process that is in the app.py 
+if we store the visitor count the process and then we scale that application each process will have different data
+and also if we want to solve them using sticky session by sending all the requests to only one server then if that server dies then entire data stored on that process memory is lost.
+
+so no past data should be stored on the process memory everything need to be stored in the backed database like redis like in the example in here app.py or else any database.
+
+this will helps us to scale easily so that every request is a new request any request can be handled by any of the server going to single backend data store.
